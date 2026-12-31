@@ -1,0 +1,12 @@
+-d
+/tmp/nb/out
+-Xmaxerrs
+2000
+src/main/java/demo/nebula/mixin/HeldItemRendererMixin.java
+src/main/java/demo/nebula/MenuScreen.java
+src/main/java/demo/nebula/Module.java
+src/main/java/demo/nebula/Katana.java
+src/main/java/demo/nebula/Modules.java
+src/main/java/demo/nebula/Config.java
+src/main/java/demo/nebula/Setting.java
+src/main/java/demo/nebula/NebulaClient.java
